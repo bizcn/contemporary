@@ -9,7 +9,7 @@
   "node": "v22.23.2",
   "pnpm": "pnpm/10.18.3 npm/? node/v22.23.2 win32 x64",
   "lockfileSha256": "8143ab9e25b0be608a302174d6a0f18616a661f2ff39c84309b65fa4041344df",
-  "generatedAt": "2026-12-04T04:00:37.924Z",
+  "generatedAt": "2026-12-04T04:54:24.118Z",
   "pages": 550,
   "indexablePages": 550,
   "searchDocuments": 470,
@@ -3182,8 +3182,8 @@
     },
     {
       "path": "en/stories/amazon-alibaba-en/index.html",
-      "bytes": 56398,
-      "sha256": "f40695d0489ecc0b95f8d621dc06e92f7989fc338e73fc8e39aebfc1ffb14467"
+      "bytes": 56406,
+      "sha256": "5b65719d9c2f089b5839c5a1558dc7708b09dc7f27ee6eeef6e6dc0f89dd8649"
     },
     {
       "path": "en/stories/apple-global-supply-chain-en/index.html",
@@ -3207,8 +3207,8 @@
     },
     {
       "path": "en/stories/container-revolution-en/index.html",
-      "bytes": 54702,
-      "sha256": "beb7ef0fabbe0809cf151072dd5f78a6858aef929eaf7b2bbaf0207c66ea3e39"
+      "bytes": 54547,
+      "sha256": "620a520052663007a17213a018c106a5b359ea3d74e577c9784776dce3128c29"
     },
     {
       "path": "en/stories/contemporary-central-west-asia-finance-en/index.html",
@@ -3302,8 +3302,8 @@
     },
     {
       "path": "en/stories/m-pesa-en/index.html",
-      "bytes": 62980,
-      "sha256": "6644549069a09b886e5b1eb5659ae5be58916dc2acd4d3df83ed86955b7de1db"
+      "bytes": 62988,
+      "sha256": "30aa838bf5fa6d839a1f8352ad2d5b5c22d65687f2984ac2d784ce6cc9541a6b"
     },
     {
       "path": "en/stories/mercado-libre-latin-america-ecommerce-en/index.html",
@@ -3312,8 +3312,8 @@
     },
     {
       "path": "en/stories/nigeria-oil-and-economy-en/index.html",
-      "bytes": 48730,
-      "sha256": "d1a9ce7947258c7eb3d14bee5ae353c699264701e7b13ab8264f5bfef96f4872"
+      "bytes": 48582,
+      "sha256": "024844739be74c4910b9a0e39d3e56ee43cab602c20c0c7a69537b1682f546a5"
     },
     {
       "path": "en/stories/pacific-islands-data-en/index.html",
@@ -4347,8 +4347,8 @@
     },
     {
       "path": "stories/amazon-alibaba-zh/index.html",
-      "bytes": 54023,
-      "sha256": "0555442c0e30d42e3e119bdab2818631a30546485bc77bb0417524268844a934"
+      "bytes": 54028,
+      "sha256": "bb4881d37ceae5641e9826d9de9d8d549e0136abc036a21a63d82bba7f0c6c6a"
     },
     {
       "path": "stories/apple-global-supply-chain-zh/index.html",
@@ -4372,8 +4372,8 @@
     },
     {
       "path": "stories/container-revolution-zh/index.html",
-      "bytes": 51188,
-      "sha256": "f5638d3f7d34a15c2af673429616739f5837bf6baa03ab9e595111d299cb187a"
+      "bytes": 51049,
+      "sha256": "004d5ee366eb24895fff7a1e61405d9e1e874a85443ed1dec64d91a45ebdef31"
     },
     {
       "path": "stories/contemporary-central-west-asia-finance-zh/index.html",
@@ -4467,8 +4467,8 @@
     },
     {
       "path": "stories/m-pesa-zh/index.html",
-      "bytes": 60544,
-      "sha256": "8454097e325dd0618b10f05f7f5d855f79060e452871e842cfa507a6506cfbfa"
+      "bytes": 60549,
+      "sha256": "4e1aa2e5ea005e7a2b0ee928e169039d610a0ea6c5bb6f5f442a687442432c21"
     },
     {
       "path": "stories/mercado-libre-latin-america-ecommerce-zh/index.html",
@@ -4477,8 +4477,8 @@
     },
     {
       "path": "stories/nigeria-oil-and-economy-zh/index.html",
-      "bytes": 46911,
-      "sha256": "d08dab10458603f346d0d02b9984cd85849685ef8da250cbe3fe86f50b8fccf7"
+      "bytes": 46776,
+      "sha256": "5a66c5ebd0caf5d16274c290ebdcb282c03a22fe1ea418dea7e98835f8c8c0bf"
     },
     {
       "path": "stories/pacific-islands-data-zh/index.html",
@@ -4503,7 +4503,7 @@
     {
       "path": "sw.js",
       "bytes": 2750,
-      "sha256": "18619a09cb4b8e517e2650a8aa5af4314ab058943d4ddd88d10499f0fcc2b3e7"
+      "sha256": "a1a1fc6e477f928e2dc938b4a0bc39e2a84c8049795e0cb3f62324206399919a"
     },
     {
       "path": "world/index.html",
